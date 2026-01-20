@@ -1,0 +1,222 @@
+{
+  "heroSlides": [
+    {
+      "id": 1,
+      "image": "https://i.postimg.cc/6Q66BgS4/osagroup1.jpg",
+      "alt": "Alumni gathering at annual meet"
+    },
+    {
+      "id": 2,
+      "image": "https://i.postimg.cc/Gp33bVNP/osabd1.jpg",
+      "alt": "School campus view"
+    },
+    {
+      "id": 3,
+      "image": "https://i.postimg.cc/Ls44mw7Z/osaevent1.jpg",
+      "alt": "Events and celebrations"
+    },
+    {
+      "id": 4,
+      "image": "https://i.postimg.cc/25jjCMJ5/osa2.jpg",
+      "alt": "Community moments"
+    }
+  ],
+  "officeBearers": {
+    "executiveCommittee": [
+      {
+        "id": 1,
+        "name": "Mr. Ramesh Chandra",
+        "position": "President",
+        "batch": "1985",
+        "image": null,
+        "bio": "Leading our alumni association with vision and dedication for the past 5 years.",
+        "email": "president@saam.org",
+        "phone": "+91 XXXXX XXXXX",
+        "message": "It gives me immense pleasure to welcome you to our alumni association. Our association is built on the foundation of shared memories, mutual support, and a commitment to giving back to our alma mater. Together, we are creating a vibrant community that connects generations of alumni."
+      },
+      {
+        "id": 2,
+        "name": "Mrs. Lakshmi Devi",
+        "position": "Vice President",
+        "batch": "1990",
+        "image": null,
+        "bio": "Passionate about connecting alumni and creating meaningful experiences.",
+        "email": "vicepresident@saam.org",
+        "phone": "+91 XXXXX XXXXX"
+      },
+      {
+        "id": 3,
+        "name": "Mr. Sanjay Kumar",
+        "position": "General Secretary",
+        "batch": "1995",
+        "image": null,
+        "bio": "Ensuring smooth operations and communication within the association.",
+        "email": "secretary@saam.org",
+        "phone": "+91 XXXXX XXXXX",
+        "message": "Welcome to our growing community! As your Secretary, I'm committed to keeping you informed about all our activities, events, and initiatives. Let's work together to make our alma mater proud and support each other in all our endeavors."
+      },
+      {
+        "id": 4,
+        "name": "Mrs. Meena Sharma",
+        "position": "Joint Secretary",
+        "batch": "2000",
+        "image": null,
+        "bio": "Supporting administrative functions and member coordination.",
+        "email": "jointsecretary@saam.org",
+        "phone": "+91 XXXXX XXXXX"
+      },
+      {
+        "id": 5,
+        "name": "Mr. Anil Verma",
+        "position": "Treasurer",
+        "batch": "1992",
+        "image": null,
+        "bio": "Managing finances with transparency and accountability.",
+        "email": "treasurer@saam.org",
+        "phone": "+91 XXXXX XXXXX"
+      }
+    ],
+    "otherMembers": [
+      {
+        "id": 6,
+        "name": "Dr. Priya Singh",
+        "position": "Cultural Secretary",
+        "batch": "1998",
+        "image": null,
+        "bio": "Organizing cultural events and entertainment programs.",
+        "email": "cultural@saam.org",
+        "phone": "+91 XXXXX XXXXX"
+      },
+      {
+        "id": 7,
+        "name": "Mr. Vikash Rao",
+        "position": "Sports Secretary",
+        "batch": "2002",
+        "image": null,
+        "bio": "Coordinating sports activities and tournaments.",
+        "email": "sports@saam.org",
+        "phone": "+91 XXXXX XXXXX"
+      },
+      {
+        "id": 8,
+        "name": "Ms. Ritu Agarwal",
+        "position": "Media Coordinator",
+        "batch": "2005",
+        "image": null,
+        "bio": "Managing social media and digital communications.",
+        "email": "media@saam.org",
+        "phone": "+91 XXXXX XXXXX"
+      }
+    ]
+  },
+  "featuredAlumni": [
+    {
+      "id": 1,
+      "name": "Dr. Priya Sharma",
+      "batch": "1995",
+      "role": "Chief Medical Officer",
+      "image": null,
+      "description": "Leading healthcare initiatives at a premier hospital"
+    },
+    {
+      "id": 2,
+      "name": "Rajesh Kumar",
+      "batch": "2000",
+      "role": "Tech Entrepreneur",
+      "image": null,
+      "description": "Founded a successful tech startup"
+    },
+    {
+      "id": 3,
+      "name": "Anita Verma",
+      "batch": "2005",
+      "role": "Civil Services",
+      "image": null,
+      "description": "Serving the nation as an IAS officer"
+    }
+  ],
+  "galleryCategories": [
+    {
+      "id": "annual-meet",
+      "name": "Annual Meet",
+      "images": []
+    },
+    {
+      "id": "sports",
+      "name": "Sports Events",
+      "images": []
+    },
+    {
+      "id": "cultural",
+      "name": "Cultural Programs",
+      "images": []
+    },
+    {
+      "id": "reunions",
+      "name": "Batch Reunions",
+      "images": []
+    }
+  ],
+  "upcomingEvents": [
+    {
+      "id": 1,
+      "title": "Annual Alumni Meet 2025",
+      "date": "2025-03-15",
+      "location": "School Campus",
+      "description": "Join us for our biggest gathering of the year!",
+      "image": null
+    },
+    {
+      "id": 2,
+      "title": "Career Guidance Workshop",
+      "date": "2025-02-20",
+      "location": "Virtual",
+      "description": "Industry experts share insights with current students.",
+      "image": null
+    },
+    {
+      "id": 3,
+      "title": "Sports Day Reunion",
+      "date": "2025-04-10",
+      "location": "School Grounds",
+      "description": "Relive the sports day memories with fellow alumni.",
+      "image": null
+    }
+  ],
+  "quickStats": {
+    "alumniCount": "5000+",
+    "batchCount": "50+",
+    "eventsCount": "100+",
+    "photosCount": "500+"
+  },
+  "alumniMarquee": {
+    "row1": [
+      { "id": 1, "name": "Amit Kumar", "image": "https://api.dicebear.com/7.x/avataaars/svg?seed=Amit" },
+      { "id": 2, "name": "Priya Singh", "image": "https://api.dicebear.com/7.x/avataaars/svg?seed=Priya" },
+      { "id": 3, "name": "Rahul Verma", "image": "https://api.dicebear.com/7.x/avataaars/svg?seed=Rahul" },
+      { "id": 4, "name": "Sunita Devi", "image": "https://api.dicebear.com/7.x/avataaars/svg?seed=Sunita" },
+      { "id": 5, "name": "Vikash Rao", "image": "https://api.dicebear.com/7.x/avataaars/svg?seed=Vikash" },
+      { "id": 6, "name": "Meena Sharma", "image": "https://api.dicebear.com/7.x/avataaars/svg?seed=Meena" },
+      { "id": 7, "name": "Anil Gupta", "image": "https://api.dicebear.com/7.x/avataaars/svg?seed=Anil" },
+      { "id": 8, "name": "Kavita Jha", "image": "https://api.dicebear.com/7.x/avataaars/svg?seed=Kavita" },
+      { "id": 9, "name": "Deepak Mishra", "image": "https://api.dicebear.com/7.x/avataaars/svg?seed=Deepak" },
+      { "id": 10, "name": "Ritu Agarwal", "image": "https://api.dicebear.com/7.x/avataaars/svg?seed=Ritu" },
+      { "id": 11, "name": "Suresh Yadav", "image": "https://api.dicebear.com/7.x/avataaars/svg?seed=Suresh" },
+      { "id": 12, "name": "Neha Pandey", "image": "https://api.dicebear.com/7.x/avataaars/svg?seed=Neha" }
+    ],
+    "row2": [
+      { "id": 13, "name": "Rajesh Kumar", "image": "https://api.dicebear.com/7.x/avataaars/svg?seed=Rajesh" },
+      { "id": 14, "name": "Anita Verma", "image": "https://api.dicebear.com/7.x/avataaars/svg?seed=Anita" },
+      { "id": 15, "name": "Sanjay Singh", "image": "https://api.dicebear.com/7.x/avataaars/svg?seed=Sanjay" },
+      { "id": 16, "name": "Pooja Sharma", "image": "https://api.dicebear.com/7.x/avataaars/svg?seed=Pooja" },
+      { "id": 17, "name": "Manoj Tiwari", "image": "https://api.dicebear.com/7.x/avataaars/svg?seed=Manoj" },
+      { "id": 18, "name": "Shweta Gupta", "image": "https://api.dicebear.com/7.x/avataaars/svg?seed=Shweta" },
+      { "id": 19, "name": "Ramesh Chandra", "image": "https://api.dicebear.com/7.x/avataaars/svg?seed=Ramesh" },
+      { "id": 20, "name": "Lakshmi Devi", "image": "https://api.dicebear.com/7.x/avataaars/svg?seed=Lakshmi" },
+      { "id": 21, "name": "Nishut Suman", "image": "https://i.postimg.cc/vZZHsCCv/Nishut.png" },
+      { "id": 22, "name": "Sarita Kumari", "image": "https://api.dicebear.com/7.x/avataaars/svg?seed=Sarita" },
+      { "id": 23, "name": "Ajay Dubey", "image": "https://api.dicebear.com/7.x/avataaars/svg?seed=Ajay" },
+      { "id": 24, "name": "Rekha Singh", "image": "https://api.dicebear.com/7.x/avataaars/svg?seed=Rekha" }
+    ]
+  }
+}
